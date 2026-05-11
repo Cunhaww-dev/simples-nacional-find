@@ -1,0 +1,6 @@
+# Um CNPJ por linha. Aceita formatado ou só números.
+# Copie este arquivo para cnpjs.txt e preencha com os CNPJs reais.
+
+47.999.119/0001-83
+26.293.083/0001-48
+04.619.739/0001-37

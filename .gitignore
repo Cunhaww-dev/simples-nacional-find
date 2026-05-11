@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Resultados gerados pelo script
+resultado_simples_*.csv
+
+# Planilha com dados sensíveis
+*.xlsx
+
+# CNPJs reais (use cnpjs.exemplo.txt como referência)
+cnpjs.txt
